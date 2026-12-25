@@ -1,9 +1,9 @@
 {
   "packageName": "com.voltgram.messenger",
-  "versionName": "0.6.1 Alpha",
-  "versionCode": 73085,
-  "releaseUrl": "https://github.com/Human-ui-OS/VoltGram/releases/tag/v0.6.1-alpha",
-  "apkUrl": "https://github.com/Human-ui-OS/VoltGram/releases/download/v0.6.1-alpha/VoltGram-arm64-v0.6.1-alpha.apk",
-  "sha256": "91597a56aae8d1747fe05dbc3d3a2287ba44ccad747efd7672a1cd8bdd491b71",
-  "notes": "VoltGram 0.6.1 Alpha (ARM64). Добавлена анонимная статистика, отключается в настройках приватности."
+  "versionName": "0.6.2 Alpha",
+  "versionCode": 73095,
+  "releaseUrl": "https://github.com/Synorix-Studio-code/VoltGram/releases/tag/v0.6.2-alpha",
+  "apkUrl": "https://github.com/Synorix-Studio-code/VoltGram/releases/download/v0.6.2-alpha/VoltGram-arm64-v0.6.2-alpha.apk",
+  "sha256": "234721258a30c86e053945d192dd5cf0abbd011f4c75b8e4bbbbebbfa2cf5539",
+  "notes": "VoltGram 0.6.2 Alpha (ARM64). Обновления переехали в новый репозиторий."
 }
