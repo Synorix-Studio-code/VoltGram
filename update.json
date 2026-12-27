@@ -1,9 +1,9 @@
 {
   "packageName": "com.voltgram.messenger",
-  "versionName": "0.6.2 Alpha",
-  "versionCode": 73095,
-  "releaseUrl": "https://github.com/Synorix-Studio-code/VoltGram/releases/tag/v0.6.2-alpha",
-  "apkUrl": "https://github.com/Synorix-Studio-code/VoltGram/releases/download/v0.6.2-alpha/VoltGram-arm64-v0.6.2-alpha.apk",
-  "sha256": "234721258a30c86e053945d192dd5cf0abbd011f4c75b8e4bbbbebbfa2cf5539",
-  "notes": "VoltGram 0.6.2 Alpha (ARM64). Обновления переехали в новый репозиторий."
+  "versionName": "0.6.3 Alpha",
+  "versionCode": 73105,
+  "releaseUrl": "https://github.com/Synorix-Studio-code/VoltGram/releases/tag/v0.6.3-alpha",
+  "apkUrl": "https://github.com/Synorix-Studio-code/VoltGram/releases/download/v0.6.3-alpha/VoltGram-arm64-v0.6.3-alpha.apk",
+  "sha256": "475bd55e36ca70e67a66ab46bb8b3bed35aed0cca7372d623530cf7fd3648b06",
+  "notes": "VoltGram 0.6.3 Alpha (ARM64). Добавлена расширенная статистика по желанию пользователя. Включается в настройках приватности и по умолчанию отключена. Передаются случайный постоянный ID установки, активность раз в минуту, модель устройства, версии системы и приложения, время, счётчики сеансов, запусков, открытий отдельных настроек и типы сбоев. При отключении ID сбрасывается."
 }
