@@ -1,9 +1,9 @@
 {
   "packageName": "com.voltgram.messenger",
-  "versionName": "0.6.4 Alpha",
-  "versionCode": 73115,
-  "releaseUrl": "https://github.com/Synorix-Studio-code/VoltGram/releases/tag/v0.6.4-alpha",
-  "apkUrl": "https://github.com/Synorix-Studio-code/VoltGram/releases/download/v0.6.4-alpha/VoltGram-arm64-v0.6.4-alpha.apk",
-  "sha256": "b5aa688ef585a5873fb7b480401d5e0e3e4d7ce901b2851fa6eb5426019fac1d",
-  "notes": "VoltGram 0.6.4 Alpha (ARM64). Добавлена расширенная статистика по желанию пользователя. Включается в настройках приватности и по умолчанию отключена. Передаются случайный постоянный ID установки, активность раз в минуту, модель устройства, версии системы и приложения, время, счётчики сеансов, запусков, открытий отдельных настроек и типы сбоев. При отключении ID сбрасывается."
+  "versionName": "0.6.6 Alpha",
+  "versionCode": 73125,
+  "releaseUrl": "https://github.com/Synorix-Studio-code/VoltGram/releases/tag/v0.6.6-alpha",
+  "apkUrl": "https://github.com/Synorix-Studio-code/VoltGram/releases/download/v0.6.6-alpha/VoltGram-arm64-v0.6.6-alpha.apk",
+  "sha256": "5e7bc4416382205c5ba6334112bfb6977cb3c3bf8b71119a5ebef78304130df8",
+  "notes": "VoltGram 0.6.6 Alpha (ARM64). Добавлены поиск и избранное в настройках. При включённом сохранении одноразовых медиа новые копии открываются на месте исходного сообщения в чате. Они хранятся на устройстве в зашифрованном виде и удаляются отдельно от архива. Старые копии остаются без изменений. Функция включена по умолчанию. Сохраняйте медиа только с согласия отправителя. Это альфа-версия, работа на телефоне пока не проверена."
 }
