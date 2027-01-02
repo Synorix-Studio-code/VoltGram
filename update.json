@@ -1,9 +1,9 @@
 {
   "packageName": "com.voltgram.messenger",
-  "versionName": "1.1.3",
-  "versionCode": 74975,
-  "releaseUrl": "https://github.com/Synorix-Studio-code/VoltGram/releases/tag/v1.1.3",
-  "apkUrl": "https://github.com/Synorix-Studio-code/VoltGram/releases/download/v1.1.3/VoltGram-arm64-v1.1.3.apk",
-  "sha256": "de290d44a8d027dc53df2f8095eba577effce6e9f3963cef720dc0c2943f34f6",
-  "notes": "VoltGram 1.1.3 (ARM64)\n\n• Добавлена локальная история правок сообщений с подсветкой отличий.\n• Обновлены стеклянные поверхности и плавность анимаций.\n• Уточнено объяснение доступа к активному музыкальному плееру: содержимое уведомлений не читается.\n• Сохранены исправления отметок и реакций, заметки и архив удалённых сообщений."
+  "versionName": "1.1.4",
+  "versionCode": 74985,
+  "releaseUrl": "https://github.com/Synorix-Studio-code/VoltGram/releases/tag/v1.1.4",
+  "apkUrl": "https://github.com/Synorix-Studio-code/VoltGram/releases/download/v1.1.4/VoltGram-arm64-v1.1.4.apk",
+  "sha256": "b8dc1f971016545e6969ee23a8fd247d357f1655b76cb301f5c753085f7aa8d4",
+  "notes": "VoltGram 1.1.4 (ARM64)\n\n• Добавлена локальная история правок сообщений с подсветкой отличий.\n• Обновлены стеклянные поверхности и плавность анимаций.\n• Улучшены стеклянные карточки заметок и сокращены лишние операции при показе списка.\n• Уточнено объяснение доступа к активному музыкальному плееру: содержимое уведомлений не читается.\n• Сохранены исправления отметок и реакций, заметки и архив удалённых сообщений."
 }
